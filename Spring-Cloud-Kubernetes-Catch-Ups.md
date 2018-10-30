@@ -5,7 +5,7 @@ If you re interested in these topics or if you want to get involved you can join
 
 # 30/10/18 Notes: 
 
-Attendees: @spencerbgibb, @ryanjbaxter, @trisberg, @iocanel, @geoand, @salaboy
+Attendees: [@spencerbgibb](http://github.com/spencerbgibb), [@ryanjbaxter](http://github.com/ryanjbaxter), [@trisberg](http://github.com/trisberg), [@iocanel](http://github.com/iocanel), [@geoand](http://github.com/geoand), [@salaboy](http://github.com/salaboy)
 
 Very productive triaging session and PR got merged! 
 
