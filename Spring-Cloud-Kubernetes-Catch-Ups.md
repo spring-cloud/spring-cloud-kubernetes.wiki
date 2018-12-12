@@ -3,6 +3,14 @@ There are our notes from these catch ups.
 If you re interested in these topics or if you want to get involved you can join us on our next catch up every Tuesday at 4:30pm London UK time. Get in touch via twitter.
 
 
+# 12/12/18 Notes: 
+Attendees: [@spencergibb](http://github.com/spencergibb), [@ryanjbaxter](http://github.com/ryanjbaxter),  [@geoand](http://github.com/geoand), [@salaboy](http://github.com/salaboy)
+- RC2 planning
+- Initial discussion on automated testing and Istio awareness initial version
+- Kubernetes APIs upgraded for RC2
+- PRs were merged and reviewed
+- Issues assigned  
+
 # 30/10/18 Notes: 
 
 Attendees: [@spencergibb](http://github.com/spencergibb), [@ryanjbaxter](http://github.com/ryanjbaxter), [@trisberg](http://github.com/trisberg), [@iocanel](http://github.com/iocanel), [@geoand](http://github.com/geoand), [@salaboy](http://github.com/salaboy)
