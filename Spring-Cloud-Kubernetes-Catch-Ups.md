@@ -1,6 +1,6 @@
 We are meeting every week to catch up on Roadmap, open issues and PRs.
 There are our notes from these catch ups. 
-If you re interested in these topics or if you want to get involved you can join us on our next catch up every Tuesday at 4:30pm London UK time. Get in touch via twitter.
+If you re interested in these topics or if you want to get involved you can join us on our next catch up every Wednesday at 4pm London UK time. Get in touch via twitter.
 
 
 # 12/12/18 Notes: 
